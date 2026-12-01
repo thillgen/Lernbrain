@@ -1,7 +1,7 @@
-/* ===================== Wissensranzen – App ===================== */
+/* ===================== Lernbrain – App ===================== */
 const SUBJ = Object.fromEntries(SUBJECTS.map((s) => [s.id, s]));
 const TOPIC = Object.fromEntries(TOPICS.map((t) => [t.id, t]));
-const LS_KEY = "wissensranzen.v1";
+const LS_KEY = "wissensranzen.v1"; // alter Schlüssel bleibt, damit gespeicherter Fortschritt erhalten bleibt
 const ROUND = 8;
 const MIX_ROUND = 10;
 const RANKS = ["Wissensfunke", "Lichtblick", "Gedankenblitz", "Kopfnuss-Profi", "Wissensrakete", "Superhirn", "Universalgenie"];

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Lern-App für das Gymnasium Klasse 5 und 6: Deutsch, Mathe, Biologie, Geschichte und Geografie.">
 <style>body{margin:0}[hidden]{display:none!important}:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}</style>
-<title>Wissensranzen</title>
+<title>Lernbrain</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap">
@@ -371,7 +371,7 @@ footer { padding-block: 0 32px; font-size: .85rem; color: var(--muted); }
 <body>
 <header class="top">
   <div class="wrap">
-    <button class="brand" type="button" aria-label="Wissensranzen – zur Startseite">Wissensranzen</button>
+    <button class="brand" type="button" aria-label="Lernbrain – zur Startseite">Lernbrain</button>
     <nav class="nav" aria-label="Hauptnavigation">
       <button type="button" data-go="home">Fächer</button>
       <button type="button" data-go="mix">Tagesmix</button>
@@ -2110,10 +2110,10 @@ function initDownloads() {
   window.claude.use("downloads").then((d) => { downloadsApi = d || null; if (view.name === "sheet") render(); }).catch(() => { downloadsApi = null; });
 }
 
-/* ===================== Wissensranzen – App ===================== */
+/* ===================== Lernbrain – App ===================== */
 const SUBJ = Object.fromEntries(SUBJECTS.map((s) => [s.id, s]));
 const TOPIC = Object.fromEntries(TOPICS.map((t) => [t.id, t]));
-const LS_KEY = "wissensranzen.v1";
+const LS_KEY = "wissensranzen.v1"; // alter Schlüssel bleibt, damit gespeicherter Fortschritt erhalten bleibt
 const ROUND = 8;
 const MIX_ROUND = 10;
 const RANKS = ["Wissensfunke", "Lichtblick", "Gedankenblitz", "Kopfnuss-Profi", "Wissensrakete", "Superhirn", "Universalgenie"];

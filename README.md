@@ -1,4 +1,4 @@
-# Wissensranzen
+# Lernbrain
 
 Interaktive Lern-App für das Gymnasium, Klassen 5 und 6 – angelehnt an den sächsischen Lehrplan.
 Fächer: Deutsch, Mathematik, Biologie, Geschichte, Geografie.
