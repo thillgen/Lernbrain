@@ -1,0 +1,21 @@
+<header class="top">
+  <div class="wrap">
+    <button class="brand" type="button" aria-label="Wissensranzen – zur Startseite">Wissensranzen</button>
+    <nav class="nav" aria-label="Hauptnavigation">
+      <button type="button" data-go="home">Fächer</button>
+      <button type="button" data-go="mix">Tagesmix</button>
+      <button type="button" data-go="register">Register <span class="count" id="regcount">0</span></button>
+    </nav>
+    <div class="stats">
+      <span class="pill" id="lvlpill" title="Dein Level"> Level 1</span>
+      <span class="pill" id="streakpill" title="Tage in Folge gelernt"> 0</span>
+    </div>
+  </div>
+</header>
+<main class="wrap" id="app" tabindex="-1"></main>
+<footer class="wrap">
+  <p id="sync" class="sync"></p>
+  <p style="margin:0">Inhalte angelehnt an den sächsischen Lehrplan für das Gymnasium, Klassen 5 und 6. Kein offizielles Lehrmaterial.</p>
+</footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<canvas id="confetti" aria-hidden="true"></canvas>
